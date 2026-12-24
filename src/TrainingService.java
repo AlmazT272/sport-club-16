@@ -6,4 +6,8 @@ public class TrainingService {
     public String markAttendance(String memberName, boolean attended) {
         return memberName + (attended ? " қатысты" : " қатыспады");
     }
+
+    public String registerForTraining(String memberName, String trainingTitle) {
+        return memberName + " -> " + trainingTitle + " (тіркелді)";
+    }
 }
