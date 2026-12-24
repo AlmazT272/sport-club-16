@@ -1,3 +1,5 @@
 public enum TrainingType {
-    FITNESS
+    CARDIO,
+    STRENGTH,
+    YOGA
 }
