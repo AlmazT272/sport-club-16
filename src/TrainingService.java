@@ -1,6 +1,6 @@
 public class TrainingService {
     public boolean canJoin(int freeSpots, boolean activeMember) {
-        return activeMember;
+        return freeSpots > 0 && activeMember;
     }
 
     public String registerForTraining(String memberName, String trainingTitle) {
